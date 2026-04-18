@@ -1,3 +1,54 @@
 <resources>
-    <string name="app_name">Lab4Mobile</string>
+    <string name="app_name">My Izhevsk</string>
+    <string name="nav_home">Home</string>
+    <string name="nav_about">About</string>
+    <string name="nav_settings">Settings</string>
+    <string name="categories">Categories</string>
+    <string name="recommendations">Recommendations</string>
+    <string name="details">Details</string>
+
+    <string name="author">Author: Nekspert</string>
+    <string name="repo">Project Repository:</string>
+    <string name="open_github">Open GitHub</string>
+    <string name="github_url">https://github.com/Nekspert/Lab4Mobile</string>
+    <string name="dark_theme">Dark Theme</string>
+    <string name="language_label">Language: English</string>
+    <string name="about_project_title">Lab4Mobile Project</string>
+
+    <string name="cat_parks">Parks in Izhevsk</string>
+    <string name="cat_universities">Universities in Izhevsk</string>
+    <string name="cat_shopping_centers">Shopping Centers in Izhevsk</string>
+
+    <string name="rec_park_1">Kirov Park</string>
+    <string name="desc_park_1">Established in 1933, Kirov Park was built by workers from the local Izhevsk factories. During World War II, it served as a formation point for several military divisions before they were sent to the front. Today, it remains the city\'s largest recreational area, preserving its historical layout and featuring various monuments from the Soviet era alongside modern attractions.</string>
+    <string name="rec_park_2">Pine Forest (Sosnovyy Bor)</string>
+    <string name="desc_park_2">A natural forest ecosystem located within the city limits. It has historically served as a protected green zone since the mid-20th century. The area contains distinct geological formations and local flora typical of the Udmurt region, providing a historical look at the landscape before the city\'s industrial expansion.</string>
+    <string name="rec_park_3">Gorky Park (Summer Garden)</string>
+    <string name="desc_park_3">The oldest park in Izhevsk, founded in 1857 as a private garden for the General\'s house. It was opened to the public after the revolution of 1917. The park is home to the General\'s House museum and historically served as the center of the city\'s cultural and social life for over 160 years.</string>
+    <string name="rec_park_4">Cosmonauts Park</string>
+    <string name="desc_park_4">Created in the late 1960s to commemorate Soviet space achievements. It houses a planetarium and historically significant exhibition halls. The park was designed as a thematic educational space for youth during the height of the space race, a purpose it continues to serve through various scientific exhibits.</string>
+    <string name="rec_park_5">Central Square</string>
+    <string name="desc_park_5">The main architectural ensemble of the city, significantly reconstructed in the 1970s. It connects the government buildings with the Izhevsk pond. Historically, it was the site of the city\'s major public gatherings and parades. The square features the Monument of Friendship between Russia and Udmurtia, built in 1958.</string>
+
+    <string name="rec_university_1">Udmurt State University (UdSU)</string>
+    <string name="desc_university_1">Founded in 1931 as the Udmurt Pedagogical Institute, it is the oldest higher education institution in Udmurtia. It gained university status in 1971. The university played a crucial role in the development of Udmurt linguistics and literature, housing rare archives and artifacts related to the history of the Finno-Ugric peoples.</string>
+    <string name="rec_university_2">Izhevsk State Technical University (ISTU)</string>
+    <string name="desc_university_2">Established in 1952 to provide engineers for the city\'s defense industry. It was renamed after Mikhail Kalashnikov, the designer of the AK-47, who lived and worked in Izhevsk. The university has historically focused on mechanical engineering and small arms design, closely collaborating with the Izhmash plant.</string>
+    <string name="rec_university_3">Izhevsk State Medical Academy (ISMA)</string>
+    <string name="desc_university_3">Opened in 1933 during a period of rapid healthcare expansion in the Soviet Union. During the 1940s, its staff and students operated numerous military hospitals in the city. The academy has been a primary center for medical research in the Urals region for over 90 years, specializing in rural health initiatives.</string>
+    <string name="rec_university_4">Izhevsk Agricultural Academy</string>
+    <string name="desc_university_4">Founded in 1943 during the war to address the urgent need for specialists in food production. The main building is a historical landmark of Soviet neoclassicism. It has historically focused on the modernization of the region\'s agricultural sector and the development of veterinary sciences.</string>
+    <string name="rec_university_5">College of Culture</string>
+    <string name="desc_university_5">Established in 1947, this institution was tasked with reviving local folk traditions and training cultural workers for rural areas after World War II. It has historically been the primary center for preserving Udmurt national costumes, music, and decorative arts through formal education.</string>
+
+    <string name="rec_shopping_center_1">Avrora Mall</string>
+    <string name="desc_shopping_center_1">Built on the site of former industrial workshops, this center represents the city\'s post-Soviet commercial transformation. Opened in the early 2000s, it was one of the first multi-functional complexes in the district, integrating retail with modern leisure facilities and reflecting the architectural changes of the city center.</string>
+    <string name="rec_shopping_center_2">Petrovsky Center</string>
+    <string name="desc_shopping_center_2">The largest shopping and entertainment complex in the region, built during the economic growth period of the 2010s. It serves as a modern community hub in the eastern part of the city. The center is known for hosting large-scale cultural events and regional trade exhibitions, reflecting the city\'s current economic status.</string>
+    <string name="rec_shopping_center_3">Italmas Mall</string>
+    <string name="desc_shopping_center_3">Named after the yellow globeflower, a symbol of Udmurtia. The complex was constructed as part of a major urban development project in the residential districts. Historically, it became the first center in the city to combine a large-scale hypermarket with a specialized thermal resort and spa complex.</string>
+    <string name="rec_shopping_center_4">Sigma Mall</string>
+    <string name="desc_shopping_center_4">Located in the historical center of Izhevsk, this modern building contrasts with the surrounding 19th-century architecture. It was developed to revitalize the central shopping district. The site historically belonged to the city\'s early merchant quarters, and its development marked a shift towards modern urban retail formats.</string>
+    <string name="rec_shopping_center_5">TSUM Izhevsk</string>
+    <string name="desc_shopping_center_5">The Central Department Store, opened in the 1970s as the premier state-run retail outlet of the city. It remains an iconic building of the Soviet modernism era. Historically, it was the only place in the city to purchase luxury goods and imported items during the Soviet period, and it continues to be a landmark of the city\'s commercial history.</string>
 </resources>
